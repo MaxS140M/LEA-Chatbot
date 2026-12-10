@@ -1,0 +1,155 @@
+intent,utterance
+greeting,hello
+greeting,hi
+greeting,hey
+greeting,hi there
+greeting,hello there
+greeting,good morning
+greeting,good afternoon
+greeting,good evening
+greeting,hey bot
+greeting,morning
+goodbye,bye
+goodbye,goodbye
+goodbye,bye bye
+goodbye,see you
+goodbye,see you later
+goodbye,see ya
+goodbye,catch you later
+goodbye,i have to go
+goodbye,i'm off now
+goodbye,good night
+goodbye,exit
+goodbye,quit
+goodbye,that's all bye
+help,help
+help,what can you do
+help,what can i ask you
+help,how does this work
+help,what are my options
+help,i need help
+help,how do i use this
+help,show me what you can do
+help,i'm stuck
+help,what do you do
+name_statement,my name is max
+name_statement,my name's priya
+name_statement,call me sam
+name_statement,you can call me chris
+name_statement,i am alex
+name_statement,i'm jordan
+name_statement,i'm called robin
+name_statement,the name's taylor
+name_statement,my name is jamie lee
+name_statement,actually my name is sam
+name_query,what is my name
+name_query,what's my name
+name_query,do you know my name
+name_query,do you remember my name
+name_query,who am i
+name_query,tell me my name
+name_query,what do you call me
+name_query,what name did i give you
+book,i want to book a viewing
+book,book a viewing
+book,make a booking
+book,can i arrange a viewing
+book,i'd like to view a property
+book,arrange a viewing
+book,i want to see a flat
+book,can you book me in
+book,viewing for two please
+book,i would like to book
+book,booking please
+book,new viewing
+book,can i view a house
+book,book me a viewing for today
+book,book a viewing for 4 on friday at 7pm
+book,viewing for two tomorrow at 6pm
+book,can i book a viewing for 3 people on saturday
+book,i'd like a viewing for 2 today
+book,arrange a viewing on the 14th for 2 people
+book,book a viewing for 1 at 10:30am next tuesday
+book,could i get a viewing for 2 on 12/11 at 17:30
+book,i'm looking to view a property
+view_booking,show my viewings
+view_booking,view my booking
+view_booking,what viewings do i have
+view_booking,check my viewing
+view_booking,do i have a viewing booked
+view_booking,list my appointments
+view_booking,when is my viewing
+view_booking,see my bookings
+change_booking,change my viewing
+change_booking,i want to change my appointment
+change_booking,modify my booking
+change_booking,move my viewing
+change_booking,update my viewing
+change_booking,can i change the time of my viewing
+change_booking,reschedule my viewing
+change_booking,edit my booking
+cancel_booking,cancel my viewing
+cancel_booking,cancel my appointment
+cancel_booking,i want to cancel
+cancel_booking,delete my booking
+cancel_booking,i don't need the viewing any more
+cancel_booking,cancel the booking
+cancel_booking,please cancel my viewing
+cancel_booking,remove my booking
+greeting,heya
+greeting,yo
+greeting,greetings
+greeting,hi bot
+greeting,"hello, is anyone there"
+greeting,hey hey
+goodbye,bye now
+goodbye,cya
+goodbye,farewell
+goodbye,later
+goodbye,"that's it, bye"
+goodbye,i'm going now
+goodbye,have a good day bye
+help,what are you for
+help,how can you help me
+help,help please
+help,what can you help with
+help,what things can i do here
+help,i don't understand how this works
+help,where do i start
+help,give me some options
+help,what can i say
+help,what are you capable of
+help,can you help
+help,what features do you have
+help,i'm confused
+name_statement,my first name is ella
+name_statement,you may call me tom
+name_statement,name's ben
+name_query,say my name
+name_query,what name do you have for me
+book,i want to view a house
+book,can i see a property
+book,schedule a viewing
+book,i'd like to look at a flat
+book,can i book an appointment to view
+book,i want an appointment
+book,make a viewing appointment
+book,viewing for 3 on monday at 11am
+view_booking,what appointments do i have
+view_booking,display my appointments
+view_booking,list my bookings
+view_booking,have i got any appointments
+view_booking,check my bookings
+view_booking,when are my viewings
+view_booking,what have i booked
+change_booking,rearrange my viewing
+change_booking,change my appointment
+change_booking,i need to move my viewing
+change_booking,can i change the day of my viewing
+change_booking,alter my booking
+cancel_booking,cancel my booking please
+cancel_booking,i won't be able to make my viewing
+cancel_booking,remove my appointment
+cancel_booking,call off my viewing
+cancel_booking,i don't want my viewing any more
+cancel_booking,scrap my booking

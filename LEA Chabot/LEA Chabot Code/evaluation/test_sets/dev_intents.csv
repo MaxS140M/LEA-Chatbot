@@ -1,0 +1,81 @@
+text,expected
+hiya,greeting
+hello bot,greeting
+good evening to you,greeting
+hey there bot,greeting
+hello again,greeting
+good morning to you,greeting
+howdy,greeting
+ok bye then,goodbye
+see you soon,goodbye
+goodbye for now,goodbye
+bye thanks,goodbye
+i'm done now bye,goodbye
+see you another time,goodbye
+talk to you later,goodbye
+what can you help me with,help
+how do i use you,help
+what are you able to do,help
+can you help me please,help
+what options do i have,help
+i don't know what to do,help
+my name is Daniel,name_statement
+you can call me Ana,name_statement
+please call me Lewis,name_statement
+i'm called Fatima,name_statement
+my name's Oliver,name_statement
+can you tell me what my name is,name_query
+do you know who i am,name_query
+what did i say my name was,name_query
+remind me of my name,name_query
+i'd like to book a viewing for friday,book
+arrange a viewing for 2 please,book
+can i book a viewing,book
+i want to see a property on saturday,book
+could i view a flat tomorrow at 3pm,book
+book me in to see a house,book
+i'd like to arrange a property viewing,book
+what appointments have i got,view_booking
+show me my viewing,view_booking
+have i got any viewings booked,view_booking
+when am i viewing the flat,view_booking
+list my viewings please,view_booking
+i need to change my viewing,change_booking
+can i move my viewing to another day,change_booking
+i want to reschedule my appointment,change_booking
+can i change the time of my appointment,change_booking
+please update my booking,change_booking
+i'd like to cancel the viewing i booked,cancel_booking
+i want to cancel my appointment,cancel_booking
+i can't make my viewing so please cancel it,cancel_booking
+cancel my appointment please,cancel_booking
+get rid of my booking,cancel_booking
+how are you today,small_talk
+are you a person,small_talk
+thank you very much,small_talk
+tell me something funny,small_talk
+how is it going,small_talk
+thanks for your help,small_talk
+are you a real human,small_talk
+tell me a funny joke,small_talk
+you are really helpful,small_talk
+what's the weather like outside,small_talk
+when do you open,question
+do you charge any fees to tenants,question
+who was the founder of facebook,question
+how much is the tenancy deposit,question
+do you allow pets in your properties,question
+what year was elvis presley born,question
+who is the owner of youtube,question
+what is the meaning of life,unknown
+my printer is broken,unknown
+purple elephant keyboard,unknown
+i like turtles,unknown
+the cat sat on the mat,unknown
+asdfgh jkl,unknown
+my car won't start,unknown
+order me a pizza,unknown
+play some music,unknown
+what is 2 plus 2,unknown
+translate this into french,unknown
+set an alarm for 7am,unknown

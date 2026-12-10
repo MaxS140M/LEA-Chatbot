@@ -1,0 +1,8 @@
+day,first_booking,last_booking,max_people
+monday,09:00,19:30,6
+tuesday,09:00,19:30,6
+wednesday,09:00,19:30,6
+thursday,09:00,19:30,6
+friday,09:00,19:30,6
+saturday,10:00,16:00,8
+sunday,,,0

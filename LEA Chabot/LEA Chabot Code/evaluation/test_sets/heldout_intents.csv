@@ -1,0 +1,55 @@
+text,expected
+hello hello,greeting
+"hey, how's it going",small_talk
+good afternoon bot,greeting
+"hi, anyone there",greeting
+evening,greeting
+"that's everything, goodbye",goodbye
+cheerio,goodbye
+bye bot,goodbye
+i'm leaving now,goodbye
+what sort of things can you do,help
+can i get some help,help
+how does this chatbot work,help
+what should i say,help
+help me out,help
+my name is Charlotte,name_statement
+just call me Raj,name_statement
+i'm Noah,name_statement
+do you remember what i'm called,name_query
+what's my name again,name_query
+i'd like to book a house viewing,book
+can i come and see a flat on monday,book
+set up a viewing for me,book
+i want to look round a property,book
+book a viewing next tuesday at 11am,book
+which viewings have i booked,view_booking
+check my appointments,view_booking
+do i have anything booked,view_booking
+show my appointments,view_booking
+i want to move my appointment,change_booking
+can i change my viewing time,change_booking
+i need a different day for my viewing,change_booking
+edit my viewing,change_booking
+cancel the viewing please,cancel_booking
+i no longer need my appointment,cancel_booking
+please delete my viewing,cancel_booking
+can i cancel,cancel_booking
+cheers for that,small_talk
+thanks so much,small_talk
+are you a computer,small_talk
+know any jokes,small_talk
+how are you feeling,small_talk
+is it nice out today,small_talk
+what are the office opening times,question
+do you have houses for sale,question
+when did the cold war begin,question
+who started walmart,question
+where do i park my bicycle,unknown
+sing me a song,unknown
+blue green red,unknown
+i lost my keys,unknown
+what's 5 times 7,unknown
+call my mum,unknown
+buy me some shoes,unknown
+my phone is broken,unknown

@@ -1,0 +1,78 @@
+topic,kind,text
+how_are_you,prompt,how are you
+how_are_you,prompt,how are you doing
+how_are_you,prompt,how's it going
+how_are_you,prompt,how are things
+how_are_you,prompt,you alright
+how_are_you,response,"I'm doing well, thanks! How about you?"
+how_are_you,response,"All good here, thanks for asking. How are you?"
+how_are_you,response,"Pretty good! How's your day going?"
+whats_up,prompt,what's up
+whats_up,prompt,what are you up to
+whats_up,prompt,sup
+whats_up,response,Just waiting to help someone book a viewing. What can I do for you?
+whats_up,response,"Not much - booking viewings, answering questions. Need anything?"
+thanks,prompt,thank you
+thanks,prompt,thanks
+thanks,prompt,thanks a lot
+thanks,prompt,cheers
+thanks,prompt,that's helpful
+thanks,response,You're welcome!
+thanks,response,Happy to help!
+thanks,response,Any time.
+are_you_human,prompt,are you a human
+are_you_human,prompt,are you a real person
+are_you_human,prompt,am i talking to a bot
+are_you_human,prompt,are you a robot
+are_you_human,prompt,are you real
+are_you_human,response,"No - I'm a chatbot, not a person. I can still help with viewings and questions though!"
+are_you_human,response,"I'm a bot, not a human. For anything I can't handle, you can call the office."
+bot_identity,prompt,who are you
+bot_identity,prompt,what are you
+bot_identity,prompt,what's your name
+bot_identity,prompt,who made you
+bot_identity,response,"I'm the London Estate Agency booking assistant - a chatbot built for a university coursework project."
+joke,prompt,tell me a joke
+joke,prompt,say something funny
+joke,prompt,make me laugh
+joke,response,Why did the house go to the doctor? It had window pains.
+joke,response,I'd tell you a joke about rent prices but it's out of your range.
+joke,response,What did the roof say to the house? I've got you covered.
+compliment,prompt,you're great
+compliment,prompt,you're very helpful
+compliment,prompt,good bot
+compliment,prompt,i like you
+compliment,response,"Thank you, that's kind of you!"
+compliment,response,"Aw, thanks!"
+insult,prompt,you're useless
+insult,prompt,bad bot
+insult,prompt,you're stupid
+insult,response,Sorry I'm not getting it right. Try 'help' to see what I can do - or rephrase and I'll try again.
+weather,prompt,how's the weather
+weather,prompt,what's the weather like
+weather,prompt,is it raining
+weather,prompt,nice weather today
+weather,prompt,is it sunny outside
+weather,response,"I can't see outside, but it's always a good day to view a new home!"
+weather,response,"No windows in here, sadly - but if it's sunny, it's a great day for a viewing."
+weather,response,"I don't have a weather forecast, but our viewings go ahead rain or shine."
+thanks,prompt,thanks for helping me
+thanks,prompt,thank you kindly
+thanks,prompt,much appreciated
+thanks,prompt,ta
+thanks,prompt,brilliant thanks
+thanks,prompt,that's great thank you
+thanks,prompt,thanks a million
+compliment,prompt,that was helpful
+compliment,prompt,you've been a great help
+compliment,prompt,nice one
+compliment,prompt,you're clever
+how_are_you,prompt,how have you been
+how_are_you,prompt,how's your day
+are_you_human,prompt,is this a real person
+are_you_human,prompt,are you an ai
+joke,prompt,do you know a joke
+joke,prompt,cheer me up
+weather,prompt,what's it like outside
+weather,prompt,is it cold today
+whats_up,prompt,what are you doing
